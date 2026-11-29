@@ -1,0 +1,11 @@
+.env
+*.p8
+*.pub
+
+# generated files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+uk_weather/target/
+uk_weather/logs/
+uk_weather/dbt_packages/

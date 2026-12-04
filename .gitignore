@@ -9,3 +9,7 @@ __pycache__/
 uk_weather/target/
 uk_weather/logs/
 uk_weather/dbt_packages/
+
+# logs
+logs/
+*.log

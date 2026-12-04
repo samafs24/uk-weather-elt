@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: TIL_PLAYGROUND
+    schema: RAHIM_WEATHER_BRONZE
+    description: "Raw data loaded by ingest/load_weather.py"
+    tables:
+      - name: raw_weather
+        description: "Daily weather per city from the Open-Meteo API, untouched"

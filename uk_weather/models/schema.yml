@@ -1,0 +1,41 @@
+version: 2
+
+models:
+  - name: stg_weather
+    description: "Cleaned daily weather. One row per city per day."
+    columns:
+      - name: city
+        description: "UK city name"
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['London', 'Manchester', 'Birmingham', 'Edinburgh', 'Cardiff']
+      - name: weather_date
+        description: "Date of the observation"
+        data_tests:
+          - not_null
+
+  - name: dim_city
+    description: "One row per city."
+    columns:
+      - name: city
+        description: "Primary key"
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_weather_monthly
+    description: "Monthly weather summary. One row per city per month."
+    columns:
+      - name: city
+        description: "Links to dim_city"
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_city')
+                field: city
+      - name: rainy_days
+        description: "Days with at least 1 mm of rain (Met Office definition)"
+        data_tests:
+          - not_null

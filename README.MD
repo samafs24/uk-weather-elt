@@ -10,7 +10,15 @@ Open-Meteo API → Python (extract + load) → Snowflake bronze
 → dbt staging (silver) → dbt marts (gold) → ready for BI tools
 
 ## Tech stack
-Python (requests, pandas) · Snowflake · dbt · SQL · Jinja · Git
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?logo=postgresql&logoColor=white)
+![Jinja](https://img.shields.io/badge/Jinja-B41717?logo=jinja&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
 
 ## What I built
 - **Ingestion:** Python script that calls the API, handles errors, and loads into
